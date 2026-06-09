@@ -7,4 +7,4 @@ class DashboardPage:
 
         current_url = self.driver.current_url.lower()
 
-        return "dashboard" in current_url
+        return "dashboard" in current_urlad
